@@ -26,11 +26,11 @@ automation that help businesses reply to leads faster and save manual work.
 
 | Project | What it is |
 |---|---|
-| [sameer-ai-agents-agency-website](https://github.com/Sameer4240360/sameer-ai-agents-agency-website) | Live agency website ([sameer-ai-agency.vercel.app](https://sameer-ai-agency.vercel.app)) with AI chatbot and automated lead system |
-| [n8n-website-lead-agent](https://github.com/Sameer4240360/n8n-website-lead-agent) | n8n automation that scores website leads HOT/WARM/COLD, saves them to Google Sheets and sends email auto-replies |
-| [coal-quiz-application-with-timer](https://github.com/Sameer4240360/coal-quiz-application-with-timer) | MCQ quiz with a 2-minute timer, permanent skip and auto-submit in EMU8086 Assembly |
-| [ML-python-projects](https://github.com/Sameer4240360/ML-python-projects) | Python & AI coursework: OOP, Pandas, Matplotlib graphs, ML classification/regression, data preprocessing, model evaluation and outlier detection |
-| [Data-Structures-and-Algorithms-Java](https://github.com/Sameer4240360/Data-Structures-and-Algorithms-Java) | 22 Java projects implementing arrays, linked lists, stacks, queues, BSTs and graphs from scratch |
+| [sameer-ai-agents-agency-website](https://github.com/sameer-ahmed-ai/sameer-ai-agents-agency-website) | Live agency website ([sameer-ai-agency.vercel.app](https://sameer-ai-agency.vercel.app)) with AI chatbot and automated lead system |
+| [n8n-website-lead-agent](https://github.com/sameer-ahmed-ai/n8n-website-lead-agent) | n8n automation that scores website leads HOT/WARM/COLD, saves them to Google Sheets and sends email auto-replies |
+| [coal-quiz-application-with-timer](https://github.com/sameer-ahmed-ai/coal-quiz-application-with-timer) | MCQ quiz with a 2-minute timer, permanent skip and auto-submit in EMU8086 Assembly |
+| [ML-python-projects](https://github.com/sameer-ahmed-ai/ML-python-projects) | Python & AI coursework: OOP, Pandas, Matplotlib graphs, ML classification/regression, data preprocessing, model evaluation and outlier detection |
+| [Data-Structures-and-Algorithms-Java](https://github.com/sameer-ahmed-ai/Data-Structures-and-Algorithms-Java) | 22 Java projects implementing arrays, linked lists, stacks, queues, BSTs and graphs from scratch |
 
 ## What I'm working on
 
