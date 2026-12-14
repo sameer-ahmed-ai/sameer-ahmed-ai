@@ -1,6 +1,6 @@
 # Hi, I'm Sameer Ahmed 👋
 
-**BS Artificial Intelligence student** at Arid University, Rawalpindi, and founder of
+**BS Artificial Intelligence student** at Barani Institute of Information Technology (BIIT), Rawalpindi, and founder of
 [**Sameer AI Agents Agency**](https://sameer-ai-agency.vercel.app) — I build AI agents and
 automation that help businesses reply to leads faster and save manual work.
 
@@ -31,6 +31,13 @@ automation that help businesses reply to leads faster and save manual work.
 | [coal-quiz-application-with-timer](https://github.com/sameer-ahmed-ai/coal-quiz-application-with-timer) | MCQ quiz with a 2-minute timer, permanent skip and auto-submit in EMU8086 Assembly |
 | [ML-python-projects](https://github.com/sameer-ahmed-ai/ML-python-projects) | Python & AI coursework: OOP, Pandas, Matplotlib graphs, ML classification/regression, data preprocessing, model evaluation and outlier detection |
 | [Data-Structures-and-Algorithms-Java](https://github.com/sameer-ahmed-ai/Data-Structures-and-Algorithms-Java) | 22 Java projects implementing arrays, linked lists, stacks, queues, BSTs and graphs from scratch |
+
+## Achievements
+
+- 🏆 **1st Position** — Line Following Robot (M Bot), 6th International Student Convention & Expo 2026, Islamabad
+- 🎓 **Generative AI Application Developer Certificate** — NCEAC-HEC Generative AI Training, Top Performer (2025)
+- 💻 **Islamabad Hack 2026** — one-day hackathon at BIIT, Rawalpindi
+- 📜 Certifications in AI Agents, AI Specialist and Digital Marketing (WsCube Tech), AI for Everyone Workshop (SkillVerse) and MikroTik (BIIT)
 
 ## What I'm working on
 
