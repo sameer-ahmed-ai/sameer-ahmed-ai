@@ -20,7 +20,7 @@ automation that help businesses reply to leads faster and save manual work.
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=plotly&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 
 ## Featured Projects
 
@@ -30,7 +30,7 @@ automation that help businesses reply to leads faster and save manual work.
 | [n8n-website-lead-agent](https://github.com/sameer-ahmed-ai/n8n-website-lead-agent) | n8n automation that scores website leads HOT/WARM/COLD, saves them to Google Sheets and sends email auto-replies |
 | [coal-quiz-application-with-timer](https://github.com/sameer-ahmed-ai/coal-quiz-application-with-timer) | Multi subject quiz (Computer, Cyber, COAL) with 1 minute 30 second timer in EMU8086 Assembly |
 | [ML-python-projects](https://github.com/sameer-ahmed-ai/ML-python-projects) | Python & AI coursework: OOP, Pandas, Matplotlib graphs, ML classification/regression, data preprocessing, model evaluation and outlier detection |
-| [Data-Structures-and-Algorithms-Java](https://github.com/sameer-ahmed-ai/Data-Structures-and-Algorithms-Java) | 23 Java projects implementing arrays, linked lists, stacks, queues, BSTs and graphs from scratch |
+| [ai-malware-classification](https://github.com/sameer-ahmed-ai/ai-malware-classification) | AI-Based Malware Classification — Random Forest (87.34% accuracy), Flask REST API and 5-page web interface |
 
 ## Achievements
 
