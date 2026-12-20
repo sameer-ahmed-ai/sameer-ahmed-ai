@@ -30,7 +30,7 @@ automation that help businesses reply to leads faster and save manual work.
 | [n8n-website-lead-agent](https://github.com/sameer-ahmed-ai/n8n-website-lead-agent) | n8n automation that scores website leads HOT/WARM/COLD, saves them to Google Sheets and sends email auto-replies |
 | [coal-quiz-application-with-timer](https://github.com/sameer-ahmed-ai/coal-quiz-application-with-timer) | Multi subject quiz (Computer, Cyber, COAL) with 1 minute 30 second timer in EMU8086 Assembly |
 | [ML-python-projects](https://github.com/sameer-ahmed-ai/ML-python-projects) | Python & AI coursework: OOP, Pandas, Matplotlib graphs, ML classification/regression, data preprocessing, model evaluation and outlier detection |
-| [ai-malware-classification](https://github.com/sameer-ahmed-ai/ai-malware-classification) | AI-Based Malware Classification — Random Forest (87.34% accuracy), Flask REST API and 5-page web interface |
+| [ai-malware-classification](https://github.com/sameer-ahmed-ai/ai-malware-classification) | AI-Based Malware Classification — Random Forest (87.34% accuracy), Flask REST API and 5-page web interface — [Live demo](https://sameer4240.pythonanywhere.com/) |
 
 ## Achievements
 
